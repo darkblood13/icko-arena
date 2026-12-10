@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#2A1B5E" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Íčko Aréna" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>Íčko Aréna</title>
+    <style>
+      /* Boot screen: kreslí se hned, bez JS. Zmizí, jakmile se aplikace vykreslí.
+         Pojistka dole ho odstraní nejpozději po 6 s, i kdyby aplikace spadla (poučení z geografie). */
+      html, body { margin: 0; background: #2A1B5E; }
+      #boot { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
+        background: radial-gradient(120% 80% at 50% 0%, #2D6BFF 0%, #2A1B5E 70%);
+        transition: opacity .35s ease-out; }
+      #boot.hide { opacity: 0; pointer-events: none; }
+      #boot .b { width: 96px; height: 96px; animation: boot-bob 1.1s ease-in-out infinite; }
+      #boot p { margin: 18px 0 0; font: 800 18px/1 system-ui, sans-serif; color: #FFD23F; letter-spacing: .04em; text-align: center; }
+      @keyframes boot-bob { 50% { transform: translateY(-10px) rotate(-4deg); } }
+      @media (prefers-reduced-motion: reduce) { #boot .b { animation: none; } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BtXFyyAB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C_1s1UpJ.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="boot" aria-hidden="true">
+      <div>
+        <svg class="b" viewBox="0 0 100 100"><ellipse cx="50" cy="14" rx="30" ry="5" fill="#2EE6D6"/><rect x="48" y="14" width="4" height="12" fill="#1B1240"/><circle cx="50" cy="56" r="32" fill="#F5F7FF" stroke="#1B1240" stroke-width="5"/><rect x="28" y="40" width="44" height="30" rx="12" fill="#1B1240"/><circle cx="41" cy="54" r="5" fill="#7CFF4F"/><circle cx="59" cy="54" r="5" fill="#7CFF4F"/><path d="M42 63 q8 6 16 0" stroke="#7CFF4F" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
+        <p>ÍČKO ARÉNA</p>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script>
+      setTimeout(function () { var b = document.getElementById('boot'); if (b) { b.classList.add('hide'); setTimeout(function () { b.remove(); }, 400); } }, 6000);
+    </script>
+  </body>
+</html>
