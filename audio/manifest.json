@@ -1,0 +1,5677 @@
+{
+"d-b-dedecek-bydli-u-reky": {
+"text": "Dědeček bydlí u řeky.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-nas-byt-je-ve-tretim-patre": {
+"text": "Náš byt je ve třetím patře.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-kobyla-pije-z-potoka": {
+"text": "Kobyla pije z potoka.",
+"voice": "ucitelka",
+"match": 0.923
+},
+"d-b-byk-stoji-za-plotem": {
+"text": "Býk stojí za plotem.",
+"voice": "ucitelka",
+"match": 0.947
+},
+"d-b-bystry-pes-hlida-dvur": {
+"text": "Bystrý pes hlídá dvůr.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-obyvatel-domu-zaleva-kytky": {
+"text": "Obyvatel domu zalévá kytky.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-v-kuchyni-byva-teplo": {
+"text": "V kuchyni bývá teplo.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-maminka-vybira-novy-nabytek": {
+"text": "Maminka vybírá nový nábytek.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-zbytek-kolace-dostane-pejsek": {
+"text": "Zbytek koláče dostane pejsek.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-vonava-bylina-roste-na-zahrade": {
+"text": "Voňavá bylina roste na zahradě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-zelena-kobylka-sedi-na-steble": {
+"text": "Zelená kobylka sedí na stéble.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-pastevec-hlida-dobytek": {
+"text": "Pastevec hlídá dobytek.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-z-lesa-tece-bystrina": {
+"text": "Z lesa teče bystřina.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-obyvaci-pokoj-je-svetly": {
+"text": "Obývací pokoj je světlý.",
+"voice": "ucitelka",
+"match": 0.957
+},
+"d-b-bylinkovy-caj-mi-chutna": {
+"text": "Bylinkový čaj mi chutná.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-byk-ma-byci-silu": {
+"text": "Býk má býčí sílu.",
+"voice": "ucitelka",
+"match": 0.938
+},
+"d-b-moje-bydliste-je-v-praze": {
+"text": "Moje bydliště je v Praze.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-liska-ma-pribytek-v-nore": {
+"text": "Liška má příbytek v noře.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-vanocni-obycej-je-hezky": {
+"text": "Vánoční obyčej je hezký.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-zbyva-nam-jen-chvilka": {
+"text": "Zbývá nám jen chvilka.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-bily-medved-zije-na-ledu": {
+"text": "Bílý medvěd žije na ledu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-bily-byk-stoji-u-plotu": {
+"text": "Bílý býk stojí u plotu.",
+"voice": "ucitelka",
+"match": 0.889
+},
+"d-b-sbiram-bylinky-na-louce": {
+"text": "Sbírám bylinky na louce.",
+"voice": "ucitelka",
+"match": 0.957
+},
+"d-b-hrib-roste-vedle-byliny": {
+"text": "Hřib roste vedle byliny.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-bizon-se-pase-vedle-byka": {
+"text": "Bizon se pase vedle býka.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-kobyla-mlsa-obili": {
+"text": "Kobyla mlsá obilí.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-bystry-kluk-prijal-nabidku": {
+"text": "Bystrý kluk přijal nabídku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-libi-se-mi-bystry-kocour": {
+"text": "Líbí se mi bystrý kocour.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-bystry-petr-vyhral-sachovou-bitvu": {
+"text": "Bystrý Petr vyhrál šachovou bitvu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-kovboj-mava-bicem-a-jede-na-kobyle": {
+"text": "Kovboj mává bičem a jede na kobyle.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-ve-skrini-je-pribor-a-zbytek-kolace": {
+"text": "Ve skříni je příbor a zbytek koláče.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-prebytek-jidla-dame-ptakum": {
+"text": "Přebytek jídla dáme ptákům.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-ubytek-snehu-je-videt": {
+"text": "Úbytek sněhu je vidět.",
+"voice": "ucitelka",
+"match": 0.952
+},
+"d-b-kazda-bytost-potrebuje-vodu": {
+"text": "Každá bytost potřebuje vodu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-starobyly-hrad-stoji-na-kopci": {
+"text": "Starobylý hrad stojí na kopci.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-chci-bydlet-u-more": {
+"text": "Chci bydlet u moře.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-obydli-medveda-je-jeskyne": {
+"text": "Obydlí medvěda je jeskyně.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-mata-je-vonava-bylina": {
+"text": "Máta je voňavá bylina.",
+"voice": "ucitelka",
+"match": 0.952
+},
+"d-b-obycejny-chleb-chutna-dobre": {
+"text": "Obyčejný chléb chutná dobře.",
+"voice": "ucitelka",
+"match": 0.963
+},
+"d-b-obyvatel-slibil-pomoc": {
+"text": "Obyvatel slíbil pomoc.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-bydlim-blizko-skoly": {
+"text": "Bydlím blízko školy.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-kobyla-bezi-po-louce": {
+"text": "Kobyla běží po louce.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-kobyla-ma-dlouhy-ocas": {
+"text": "Kobyla má dlouhý ocas.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-dobytek-pije-z-koryta": {
+"text": "Dobytek pije z koryta.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-b-bystra-liska-lovi-v-noci": {
+"text": "Bystrá liška loví v noci.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-byliny": {
+"text": "Byliny léčí.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-pribytek": {
+"text": "V lese stojí dřevěný příbytek.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-scitani": {
+"text": "Sčítání obyvatel je důležité.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-sbirka": {
+"text": "Sbírka mincí leží ve skříni.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-nabidka": {
+"text": "To je skvělá nabídka.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-holubice": {
+"text": "Bílá holubice letí nad městem.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bystre": {
+"text": "Bystré a hbité děti vyhrály závod.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-pribil": {
+"text": "Táta přibil hřebík.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-komari": {
+"text": "Komáři a ovádi jsou neodbytní.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-byk": {
+"text": "Býk je býložravec.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-kobyla": {
+"text": "Kobyla pobíhala v ohradě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bydlim": {
+"text": "Bydlím v bytě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-byk-louka": {
+"text": "Býk spí na louce.",
+"voice": "ucitelka",
+"match": 0.839
+},
+"d-kobyla-hribe": {
+"text": "Kobyla má hříbě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-nabytek": {
+"text": "Nábytek je nový.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-dobytek": {
+"text": "Dobytek se pase na louce.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-obyvatele": {
+"text": "Obyvatelé vsi slavili.",
+"voice": "ucitelka",
+"match": 0.927
+},
+"d-bystry": {
+"text": "Bystrý chlapec odpověděl.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-krabice": {
+"text": "Krabice je těžká.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-rybiz": {
+"text": "Rybíz je kyselý.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bily-kralik": {
+"text": "Bílý králík skáče.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-hbity-kocour": {
+"text": "Hbitý kocour zmizel.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-sbiram": {
+"text": "Sbírám mušle.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-dobihame": {
+"text": "Dobíhám autobus.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-holubice-strecha": {
+"text": "Holubice sedí na střeše.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-hrebik-zed": {
+"text": "Hřebík je ve zdi.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-byliny-louka": {
+"text": "Na louce rostou byliny.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-babicka-bonbon": {
+"text": "Babička nabídla bonbón.",
+"voice": "ucitelka",
+"match": 0.955
+},
+"d-zbyl": {
+"text": "Zbyl jen kousek chleba.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bidlo": {
+"text": "Bidlo je pro slepice.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-obili": {
+"text": "Obilí zraje na poli.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bizon": {
+"text": "Bizon žije v prérii.",
+"voice": "ucitelka",
+"match": 0.895
+},
+"d-kabina": {
+"text": "Kabina je malá.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-nabijecka": {
+"text": "Nabíječka leží na stole.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-vybiram": {
+"text": "Vybírám dárek.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bylozravec": {
+"text": "Býložravec jí trávu.",
+"voice": "ucitelka",
+"match": 0.947
+},
+"d-ubyva": {
+"text": "Ubývá sněhu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-obycejny": {
+"text": "Dnes je obyčejný den.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bilek": {
+"text": "Bílek je v misce.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-babicka-babovka": {
+"text": "Babička upekla bábovku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-byli-doma": {
+"text": "Byli jsme doma.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-brzy-zima": {
+"text": "Brzy bude zima.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-zitra-vylet": {
+"text": "Zítra jedeme na výlet.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-jazyk-pes": {
+"text": "Pes vyplázl jazyk.",
+"voice": "ucitelka",
+"match": 0.971
+},
+"d-nazyva-strom": {
+"text": "Ten strom se nazývá dub.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-zima-snih": {
+"text": "V zimě padá sníh.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-brzy-jaro": {
+"text": "Brzy přijde jaro.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-zitra-sobota": {
+"text": "Zítra je sobota.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-jazyk-ukaz": {
+"text": "Ukaž mi jazyk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-brzy-vstanu": {
+"text": "Brzy vstanu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-nazyva-reka": {
+"text": "Ta řeka se nazývá Labe.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bydli-vesnice": {
+"text": "Babička bydlí na vesnici.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bydlime-pod-strechou": {
+"text": "Bydlíme v bytě pod střechou.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-kobylka-trava": {
+"text": "Kobylka skáče v trávě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-byk-pastva": {
+"text": "Býk se pase na pastvě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-obyvatele-mesta": {
+"text": "Obyvatelé města mají radost.",
+"voice": "ucitelka",
+"match": 0.963
+},
+"d-bystre-dite": {
+"text": "Bystré dítě rychle počítá.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bystrina-hory": {
+"text": "Bystřina teče dolů z hor.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bylinky-caj": {
+"text": "Maminka sbírá bylinky na čaj.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-nabytek-pokoj": {
+"text": "Nábytek stojí v pokoji.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-dobytek-chlev": {
+"text": "Dobytek spí ve chlévě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-byl-honza": {
+"text": "Včera byl Honza ve škole.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-byli-hriste": {
+"text": "Byli jsme na hřišti.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-zbylo-bonbony": {
+"text": "Zbylo nám pár bonbonů.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-tata-polici": {
+"text": "Táta přibil polici na zeď.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-hodiny-biji": {
+"text": "Hodiny na věži bijí poledne.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bubenik-bije": {
+"text": "Bubeník bije do bubnu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bily-snih": {
+"text": "Bílý sníh pokryl střechy.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-biskup-kostel": {
+"text": "Biskup šel do kostela.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-pastyr-bic": {
+"text": "Pastýř nosí bič.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bizon-hlava": {
+"text": "Bizon má velkou hlavu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bidlo-kurnik": {
+"text": "Bidlo v kurníku je dřevěné.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-slepice-bidle": {
+"text": "Slepice sedí na bidle.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-teta-nabidla": {
+"text": "Teta nabídla dětem čaj.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-nabijecka-zasuvka": {
+"text": "Nabíječka je v zásuvce.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-nabijim-mobil": {
+"text": "Nabíjím mobil před spaním.",
+"voice": "ucitelka",
+"match": 0.958
+},
+"d-rytir-dobyl": {
+"text": "Rytíř dobyl hrad.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-horolezec-vrchol": {
+"text": "Horolezec dobyl vrchol.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-obycejny-den": {
+"text": "Obyčejný den byl hezký.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-braska-bystry": {
+"text": "Brácha je bystrý kluk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-ryby-rybnik": {
+"text": "Ryby plavou v rybníku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-hrib-les": {
+"text": "Hřib roste v lese.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-briza-cesta": {
+"text": "Bříza stojí u cesty.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bricho-boli": {
+"text": "Břicho mě bolí.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-pribor-stul": {
+"text": "Příbor leží na stole.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-pribeh-hezky": {
+"text": "Příběh byl hezký.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-pribuzni-nedele": {
+"text": "Příbuzní přijeli v neděli.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-hnizdo-obydli": {
+"text": "Hnízdo je obydlí ptáků.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bytost": {
+"text": "bytost",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-dobyyt": {
+"text": "dobýt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-nabyyt": {
+"text": "nabýt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-odbyyt": {
+"text": "odbýt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-zbyyt": {
+"text": "zbýt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-pribyyt": {
+"text": "přibýt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-starobylyy": {
+"text": "starobylý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bydlenii": {
+"text": "bydlení",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obydlii": {
+"text": "obydlí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bydlet": {
+"text": "bydlet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obyvatel": {
+"text": "obyvatel",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obyvatelstvo": {
+"text": "obyvatelstvo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obycej": {
+"text": "obyčej",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obycejnyy": {
+"text": "obyčejný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-neobycejnyy": {
+"text": "neobyčejný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bystrina": {
+"text": "bystřina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bystrost": {
+"text": "bystrost",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bylina": {
+"text": "bylina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byylii": {
+"text": "býlí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byylozravec": {
+"text": "býložravec",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bylinkaar": {
+"text": "bylinkář",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-kobyla": {
+"text": "kobyla",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-kobylka": {
+"text": "kobylka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byyk": {
+"text": "býk",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byycii": {
+"text": "býčí",
+"voice": "ucitelka",
+"match": 0.75
+},
+"w/b-babicka": {
+"text": "babička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bic": {
+"text": "bič",
+"voice": "ucitelka",
+"match": 0.667
+},
+"w/b-biciik": {
+"text": "bičík",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-biilek": {
+"text": "bílek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-biilyy": {
+"text": "bílý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bitka": {
+"text": "bitka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bitevnii": {
+"text": "bitevní",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-dobiihat": {
+"text": "dobíhat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-ubiihat": {
+"text": "ubíhat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-krabice": {
+"text": "krabice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-krabicka": {
+"text": "krabička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-nabiidka": {
+"text": "nabídka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-nabityy": {
+"text": "nabitý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-nabil": {
+"text": "nabil",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-rybiiz": {
+"text": "rybíz",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-rybii": {
+"text": "rybí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-zabicka": {
+"text": "žabička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-holubice": {
+"text": "holubice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bidlo": {
+"text": "bidlo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-biit": {
+"text": "bít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-rozbityy": {
+"text": "rozbitý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-rozbiit": {
+"text": "rozbít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-biskup": {
+"text": "biskup",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-kabina": {
+"text": "kabina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-jerabina": {
+"text": "jeřabina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-trubicka": {
+"text": "trubička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-sliibit": {
+"text": "slíbit",
+"voice": "ucitelka",
+"match": 0.833
+},
+"w/b-liibit": {
+"text": "líbit",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/b-zlobivyy": {
+"text": "zlobivý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-chlebiicek": {
+"text": "chlebíček",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-drobit": {
+"text": "drobit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-pribytek-r": {
+"text": "příbytek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-pribil-r": {
+"text": "přibil",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-pribyl-r": {
+"text": "přibyl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-pribit-r": {
+"text": "přibít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-hriibek": {
+"text": "hříbek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-sibal": {
+"text": "šibal",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-zivobytii": {
+"text": "živobytí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-briiza": {
+"text": "bříza",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bricho": {
+"text": "břicho",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-priibuznyy": {
+"text": "příbuzný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-priibor": {
+"text": "příbor",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byliny-n": {
+"text": "byliny",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-prisel": {
+"text": "přišel",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-prinesl": {
+"text": "přinesl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-cistyy": {
+"text": "čistý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-ridic": {
+"text": "řidič",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-zirafa": {
+"text": "žirafa",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-siska": {
+"text": "šiška",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-jitro": {
+"text": "jitro",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-cihla": {
+"text": "cihla",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byte": {
+"text": "bytě",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bytu": {
+"text": "bytu",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-priibytky": {
+"text": "příbytky",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bydlii": {
+"text": "bydlí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bydlel": {
+"text": "bydlel",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obyvatelka": {
+"text": "obyvatelka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bystre": {
+"text": "bystře",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-kobyly": {
+"text": "kobyly",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-zbyl": {
+"text": "zbyl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byl": {
+"text": "byl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byli": {
+"text": "byli",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bil": {
+"text": "bil",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-biidnyy": {
+"text": "bídný",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/b-obilnice": {
+"text": "obilnice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-biologie": {
+"text": "biologie",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-slysenii": {
+"text": "slyšení",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-slysitelnyy": {
+"text": "slyšitelný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-neslysiicii": {
+"text": "neslyšící",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-mlyyn": {
+"text": "mlýn",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-mlyynskyy": {
+"text": "mlýnský",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-blyysknout": {
+"text": "blýsknout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-zablyyskat": {
+"text": "zablýskat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-blyyskavice": {
+"text": "blýskavice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plyytvaanii": {
+"text": "plýtvání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-vzlyk": {
+"text": "vzlyk",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lysyy": {
+"text": "lysý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lysina": {
+"text": "lysina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lyyko": {
+"text": "lýko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lyytko": {
+"text": "lýtko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lyze": {
+"text": "lyže",
+"voice": "ucitelka",
+"match": 0.75
+},
+"w/l-lyzovat": {
+"text": "lyžovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plys": {
+"text": "plyš",
+"voice": "ucitelka",
+"match": 0.75
+},
+"w/l-liska": {
+"text": "liška",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lilek": {
+"text": "lilek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lidovyy": {
+"text": "lidový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-listii": {
+"text": "listí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-linie": {
+"text": "linie",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lista": {
+"text": "lišta",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-slib": {
+"text": "slib",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-slimaak": {
+"text": "slimák",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-sliidit": {
+"text": "slídit",
+"voice": "ucitelka",
+"match": 0.833
+},
+"w/l-bliizko": {
+"text": "blízko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-blizna": {
+"text": "blizna",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-bliizit": {
+"text": "blížit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-kliic": {
+"text": "klíč",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-holic": {
+"text": "holič",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-policie": {
+"text": "policie",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-umyyvat": {
+"text": "umývat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-smyyt": {
+"text": "smýt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mytii": {
+"text": "mytí",
+"voice": "ucitelka",
+"match": 0.5
+},
+"w/m-myslit": {
+"text": "myslit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-myslenka": {
+"text": "myšlenka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-premyyslet": {
+"text": "přemýšlet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-vymyslit": {
+"text": "vymyslit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-nesmysl": {
+"text": "nesmysl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-myylit": {
+"text": "mýlit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-omyl": {
+"text": "omyl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mylnyy": {
+"text": "mylný",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/m-mylne": {
+"text": "mylně",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-hmyzii": {
+"text": "hmyzí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mys": {
+"text": "myš",
+"voice": "ucitelka",
+"match": 0.667
+},
+"w/m-myska": {
+"text": "myška",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-hlemyyzd": {
+"text": "hlemýžď",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-vymyytit": {
+"text": "vymýtit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-zamykat": {
+"text": "zamykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-smyykat": {
+"text": "smýkat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-dmyychadlo": {
+"text": "dmýchadlo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-nadmyychat": {
+"text": "nadmýchat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-chmyyrii": {
+"text": "chmýří",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mykat": {
+"text": "mykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miit": {
+"text": "mít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miicha": {
+"text": "mícha",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-milyy": {
+"text": "milý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-milenka": {
+"text": "milenka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miisto": {
+"text": "místo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mizet": {
+"text": "mizet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-zmizet": {
+"text": "zmizet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miska": {
+"text": "miska",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mikrofon": {
+"text": "mikrofon",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miira": {
+"text": "míra",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miic": {
+"text": "míč",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miicek": {
+"text": "míček",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miile": {
+"text": "míle",
+"voice": "ucitelka",
+"match": 0.4
+},
+"w/m-miisit": {
+"text": "mísit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-minout": {
+"text": "minout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-minuta": {
+"text": "minuta",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-minulyy": {
+"text": "minulý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mince": {
+"text": "mince",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miirnyy": {
+"text": "mírný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miirit": {
+"text": "mířit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-ministr": {
+"text": "ministr",
+"voice": "ucitelka",
+"match": 0.933
+},
+"w/m-mimo": {
+"text": "mimo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-komiin": {
+"text": "komín",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-domino": {
+"text": "domino",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-samice": {
+"text": "samice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-zamiichat": {
+"text": "zamíchat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-zamiitnout": {
+"text": "zamítnout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-smiich": {
+"text": "smích",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-smiitko": {
+"text": "smítko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-smiirit": {
+"text": "smířit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pyycha": {
+"text": "pýcha",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pytel": {
+"text": "pytel",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pysk": {
+"text": "pysk",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-slepyys": {
+"text": "slepýš",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pyl": {
+"text": "pyl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-kopyto": {
+"text": "kopyto",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-trpytit": {
+"text": "třpytit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-zpytovat": {
+"text": "zpytovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pyyr": {
+"text": "pýr",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pysnyy": {
+"text": "pyšný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pyskatyy": {
+"text": "pyskatý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-netopyyrii": {
+"text": "netopýří",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pylovyy": {
+"text": "pylový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-opylovaanii": {
+"text": "opylování",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-kopyytko": {
+"text": "kopýtko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-trpyt": {
+"text": "třpyt",
+"voice": "ucitelka",
+"match": 0.417
+},
+"w/p-trpytivyy": {
+"text": "třpytivý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-nacepyyrenyy": {
+"text": "načepýřený",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pila": {
+"text": "pila",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pilniik": {
+"text": "pilník",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pivo": {
+"text": "pivo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piisen": {
+"text": "píseň",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piismo": {
+"text": "písmo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piiskat": {
+"text": "pískat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piile": {
+"text": "píle",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pivnice": {
+"text": "pivnice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pilulka": {
+"text": "pilulka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pilovat": {
+"text": "pilovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piliir": {
+"text": "pilíř",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pisatel": {
+"text": "pisatel",
+"voice": "ucitelka",
+"match": 0.857
+},
+"w/p-piiskaanii": {
+"text": "pískání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piiskot": {
+"text": "pískot",
+"voice": "ucitelka",
+"match": 0.909
+},
+"w/p-piiskovyy": {
+"text": "pískový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piismenko": {
+"text": "písmenko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piichaanii": {
+"text": "píchání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piit": {
+"text": "pít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-syrovyy": {
+"text": "syrový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sychravyy": {
+"text": "sychravý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-syycek": {
+"text": "sýček",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sysel": {
+"text": "sysel",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sycet": {
+"text": "syčet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sypat": {
+"text": "sypat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sytost": {
+"text": "sytost",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-syyrovyy": {
+"text": "sýrový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-syrovost": {
+"text": "syrovost",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sychravo": {
+"text": "sychravo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-vysychat": {
+"text": "vysychat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-zasychat": {
+"text": "zasychat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-zasycet": {
+"text": "zasyčet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-naasyp": {
+"text": "násyp",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-silnyy": {
+"text": "silný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-silnice": {
+"text": "silnice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sirup": {
+"text": "sirup",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-siit": {
+"text": "síť",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sivyy": {
+"text": "sivý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-siin": {
+"text": "síň",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-usiinat": {
+"text": "usínat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sirotcinec": {
+"text": "sirotčinec",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-siidlit": {
+"text": "sídlit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-silnicnii": {
+"text": "silniční",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-uusilii": {
+"text": "úsilí",
+"voice": "ucitelka",
+"match": 0.417
+},
+"w/s-zasiit": {
+"text": "zasít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-osivo": {
+"text": "osivo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-osirelyy": {
+"text": "osiřelý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sireena": {
+"text": "siréna",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-odesiilat": {
+"text": "odesílat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-zasiilat": {
+"text": "zasílat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-silnejsii": {
+"text": "silnější",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ryba": {
+"text": "ryba",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-kyselyy": {
+"text": "kyselý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-dyyne": {
+"text": "dýně",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-vysokyy": {
+"text": "vysoký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-byliny": {
+"text": "byliny",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ryyma": {
+"text": "rýma",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ryyze": {
+"text": "rýže",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-rytiir": {
+"text": "rytíř",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-dyym": {
+"text": "dým",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tyc": {
+"text": "tyč",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tyym": {
+"text": "tým",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-chystat": {
+"text": "chystat",
+"voice": "ucitelka",
+"match": 0.933
+},
+"w/tabor-niizkyy": {
+"text": "nízký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-hlubokyy": {
+"text": "hluboký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-cernyy": {
+"text": "černý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-zelenyy": {
+"text": "zelený",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-lehkyy": {
+"text": "lehký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-knihy": {
+"text": "knihy",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-kocky": {
+"text": "kočky",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ruky": {
+"text": "ruky",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ploty": {
+"text": "ploty",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-kluky": {
+"text": "kluky",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tygr": {
+"text": "tygr",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-hustyy": {
+"text": "hustý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-pohodlnyy": {
+"text": "pohodlný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-zirafa": {
+"text": "žirafa",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-siska": {
+"text": "šiška",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-cistyy": {
+"text": "čistý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ridic": {
+"text": "řidič",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-cibule": {
+"text": "cibule",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-prisel": {
+"text": "přišel",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-priiklad": {
+"text": "příklad",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-sirokyy": {
+"text": "široký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-riici": {
+"text": "říci",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-riijen": {
+"text": "říjen",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jiidlo": {
+"text": "jídlo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-zivyy": {
+"text": "živý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-sikovnyy": {
+"text": "šikovný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciise": {
+"text": "číše",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jiz": {
+"text": "již",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-priitel": {
+"text": "přítel",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-priijemnyy": {
+"text": "příjemný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-zidle": {
+"text": "židle",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-siipek": {
+"text": "šípek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-riikat": {
+"text": "říkat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ziizen": {
+"text": "žízeň",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciisar": {
+"text": "císař",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciisniik": {
+"text": "číšník",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ridit": {
+"text": "řidit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-suchyy": {
+"text": "suchý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-hluchyy": {
+"text": "hluchý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-strechy": {
+"text": "střechy",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-mouchy": {
+"text": "mouchy",
+"voice": "ucitelka",
+"match": 0.923
+},
+"w/tabor-kyychat": {
+"text": "kýchat",
+"voice": "ucitelka",
+"match": 0.769
+},
+"w/tabor-kuchyne": {
+"text": "kuchyně",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-hymna": {
+"text": "hymna",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-sestry": {
+"text": "sestry",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-dobryy": {
+"text": "dobrý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-vody": {
+"text": "vody",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-zahrady": {
+"text": "zahrady",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-sady": {
+"text": "sady",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tvrdyy": {
+"text": "tvrdý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-boty": {
+"text": "boty",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-paty": {
+"text": "paty",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-bohatyy": {
+"text": "bohatý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-dny": {
+"text": "dny",
+"voice": "ucitelka",
+"match": 0.375
+},
+"w/tabor-strany": {
+"text": "strany",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-plnyy": {
+"text": "plný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-brany": {
+"text": "brany",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-bezii": {
+"text": "běží",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-zivocich": {
+"text": "živočich",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-mysi": {
+"text": "myši",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-piisii": {
+"text": "píší",
+"voice": "ucitelka",
+"match": 0.75
+},
+"w/tabor-ucii": {
+"text": "učí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-cichat": {
+"text": "čichat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-riise": {
+"text": "říše",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-varii": {
+"text": "vaří",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tvorit": {
+"text": "tvořit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-citrusy": {
+"text": "citrusy",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jirina": {
+"text": "jiřina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyt": {
+"text": "výt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyr": {
+"text": "výr",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyhen": {
+"text": "výheň",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vykat": {
+"text": "vykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vykaanii": {
+"text": "vykání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyska": {
+"text": "výška",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyssii": {
+"text": "vyšší",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zvyysit": {
+"text": "zvýšit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vytii": {
+"text": "vytí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyskaanii": {
+"text": "výskání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zvyk": {
+"text": "zvyk",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-obvyklyy": {
+"text": "obvyklý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-naavyk": {
+"text": "návyk",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyletet": {
+"text": "vyletět",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyypis": {
+"text": "výpis",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/v-vyrobit": {
+"text": "vyrobit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-videt": {
+"text": "vidět",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viila": {
+"text": "víla",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vinice": {
+"text": "vinice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vina": {
+"text": "vina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vinit": {
+"text": "vinit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viiko": {
+"text": "víko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viicko": {
+"text": "víčko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viic": {
+"text": "víc",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viitat": {
+"text": "vítat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viitez": {
+"text": "vítěz",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viitezstvii": {
+"text": "vítězství",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vidle": {
+"text": "vidle",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viset": {
+"text": "viset",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vichrice": {
+"text": "vichřice",
+"voice": "ucitelka",
+"match": 0.824
+},
+"w/v-vila": {
+"text": "vila",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vidlicka": {
+"text": "vidlička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-visacii": {
+"text": "visací",
+"voice": "ucitelka",
+"match": 0.769
+},
+"w/v-viiteznyy": {
+"text": "vítězný",
+"voice": "ucitelka",
+"match": 0.857
+},
+"w/v-neviditelnyy": {
+"text": "neviditelný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vinaarna": {
+"text": "vinárna",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vichr": {
+"text": "vichr",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zavinit": {
+"text": "zavinit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zviire": {
+"text": "zvíře",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zviirata": {
+"text": "zvířata",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-dviirka": {
+"text": "dvířka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-brzy": {
+"text": "brzy",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-jazyycek": {
+"text": "jazýček",
+"voice": "ucitelka",
+"match": 0.857
+},
+"w/z-dvojjazycnyy": {
+"text": "dvojjazyčný",
+"voice": "ucitelka",
+"match": 0.952
+},
+"w/z-nazyyvat": {
+"text": "nazývat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-nazyyvaanii": {
+"text": "nazývání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-zima": {
+"text": "zima",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-zimovat": {
+"text": "zimovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-zimnice": {
+"text": "zimnice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-zimomrivyy": {
+"text": "zimomřivý",
+"voice": "ucitelka",
+"match": 0.947
+},
+"w/z-ziitra": {
+"text": "zítra",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-ziitrejsii": {
+"text": "zítřejší",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-zisk": {
+"text": "zisk",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-zinek": {
+"text": "zinek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-zinkovyy": {
+"text": "zinkový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-ziivat": {
+"text": "zívat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-kobyla-hribe-voda": {
+"text": "Kobyla a hříbě pijí vodu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-bycek-maly": {
+"text": "Býček je malý býk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-obyvak-svetly": {
+"text": "Obývák je světlý.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-libi-kolo": {
+"text": "Líbí se mi tvoje kolo.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-slibil-bonbon": {
+"text": "Slíbil mi bonbón.",
+"voice": "ucitelka",
+"match": 0.938
+},
+"d-sbirame-orechy": {
+"text": "Sbíráme ořechy v lese.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-vybirame-darek": {
+"text": "Vybíráme dárek pro mámu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-nezlob-babicku": {
+"text": "Nezlob babičku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-slysimzpevptaka": {
+"text": "Slyším zpěv ptáka.",
+"voice": "ucitelka",
+"match": 0.938
+},
+"d-l-babickaspatneslysi": {
+"text": "Babička špatně slyší.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-zvonekjedobreslysitelny": {
+"text": "Zvonek je dobře slyšitelný.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-honzauslyselhrom": {
+"text": "Honza uslyšel hrom.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-dedecekmastarymlyn": {
+"text": "Dědeček má starý mlýn.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-mlynarmelemouku": {
+"text": "Mlynář mele mouku.",
+"voice": "ucitelka",
+"match": 0.971
+},
+"d-l-mlyneknakavuhuci": {
+"text": "Mlýnek na kávu hučí.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-venkuseblyska": {
+"text": "Venku se blýská.",
+"voice": "ucitelka",
+"match": 0.933
+},
+"d-l-zablyskalosenadlesem": {
+"text": "Zablýskalo se nad lesem.",
+"voice": "ucitelka",
+"match": 0.957
+},
+"d-l-blyskaviceosvetlilaoblohu": {
+"text": "Blýskavice osvětlila oblohu.",
+"voice": "ucitelka",
+"match": 0.963
+},
+"d-l-nesmimpolykatzvykacku": {
+"text": "Nesmím polykat žvýkačku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-pesspolykalcelyparek": {
+"text": "Pes spolykal celý párek.",
+"voice": "ucitelka",
+"match": 0.978
+},
+"d-l-rekaplynekmori": {
+"text": "Řeka plyne k moři.",
+"voice": "ucitelka",
+"match": 0.909
+},
+"d-l-listplyneporece": {
+"text": "List plyne po řece.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-plynovysporakjehorky": {
+"text": "Plynový sporák je horký.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-evacteplynuleanahlas": {
+"text": "Eva čte plynule a nahlas.",
+"voice": "ucitelka",
+"match": 0.979
+},
+"d-l-neplytvejvodou": {
+"text": "Neplýtvej vodou.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-plytvanijidlemjespatne": {
+"text": "Plýtvání jídlem je špatné.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-sestratisevzlykala": {
+"text": "Sestra tiše vzlykala.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-klukvzlykaahledamaminku": {
+"text": "Kluk vzlyká a hledá maminku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-dedecekjelysy": {
+"text": "Dědeček je lysý.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-nahlavemalysinu": {
+"text": "Na hlavě má lysinu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-fotbalistamasilnelytko": {
+"text": "Fotbalista má silné lýtko.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-kosikjezlyka": {
+"text": "Košík je z lýka.",
+"voice": "ucitelka",
+"match": 0.966
+},
+"d-l-pelynekjehorkabylina": {
+"text": "Pelyněk je hořká bylina.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-novalyzeleziudveri": {
+"text": "Nová lyže leží u dveří.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-tataradlyzuje": {
+"text": "Táta rád lyžuje.",
+"voice": "ucitelka",
+"match": 0.933
+},
+"d-l-lyzarsjizdiprudkysvah": {
+"text": "Lyžař sjíždí prudký svah.",
+"voice": "ucitelka",
+"match": 0.958
+},
+"d-l-lyzovanijezabava": {
+"text": "Lyžování je zábava.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-plysovymedvidekspivposteli": {
+"text": "Plyšový medvídek spí v posteli.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-maminkakoupilaplysovehozajic": {
+"text": "Maminka koupila plyšového zajíčka.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-linykocournicneslysi": {
+"text": "Líný kocour nic neslyší.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-podlipouslysimzpev": {
+"text": "Pod lípou slyším zpěv.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-slibdodrzimanebuduplytvat": {
+"text": "Slib dodržím a nebudu plýtvat.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-vetridejeklidaslysimtikot": {
+"text": "Ve třídě je klid a slyším tikot.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-kotelizemlekoaslysizvonek": {
+"text": "Kotě líže mléko a slyší zvonek.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-tatineklisujeovoceumlyna": {
+"text": "Tatínek lisuje ovoce u mlýna.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-sovanalipedobreslysi": {
+"text": "Sova na lípě dobře slyší.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-mamavarilileknaplynu": {
+"text": "Máma vaří lilek na plynu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-l-lyzarzapichlkolikdosnehu": {
+"text": "Lyžař zapíchl kolík do sněhu.",
+"voice": "ucitelka",
+"match": 0.964
+},
+"d-m-mymameradileto": {
+"text": "My máme rádi léto.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-mamamyjetalir": {
+"text": "Máma myje talíř.",
+"voice": "ucitelka",
+"match": 0.857
+},
+"d-m-predjidlemsiumyjiruce": {
+"text": "Před jídlem si umyji ruce.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-tomsimyjeoblicej": {
+"text": "Tom si myje obličej.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-mydlovonipolevanduli": {
+"text": "Mýdlo voní po levanduli.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-umyvadlojeplnevody": {
+"text": "Umyvadlo je plné vody.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-tatamyjeauto": {
+"text": "Táta myje auto.",
+"voice": "ucitelka",
+"match": 0.966
+},
+"d-m-sestramyslinaleto": {
+"text": "Sestra myslí na léto.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-mamnovoumyslenku": {
+"text": "Mám novou myšlenku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-premyslimoukolu": {
+"text": "Přemýšlím o úkolu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-vymysleljsemhru": {
+"text": "Vymyslel jsem hru.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-tojeuplnynesmysl": {
+"text": "To je úplný nesmysl.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-vecvicenijeomyl": {
+"text": "Ve cvičení je omyl.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-tedsemylis": {
+"text": "Teď se mýlíš.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-hmyzbzucinalouce": {
+"text": "Hmyz bzučí na louce.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-hmyzibodnutiboli": {
+"text": "Hmyzí bodnutí bolí.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-mysbezidodiry": {
+"text": "Myš běží do díry.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-myskaseschovalavdire": {
+"text": "Myška se schovala v díře.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-kockachytilamys": {
+"text": "Kočka chytila myš.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-hlemyzdlezepolistu": {
+"text": "Hlemýžď leze po listu.",
+"voice": "ucitelka",
+"match": 0.927
+},
+"d-m-hlemyzdiulitajetvrda": {
+"text": "Hlemýždí ulita je tvrdá.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-tatazamykadvere": {
+"text": "Táta zamyká dveře.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-maminkazamykaauto": {
+"text": "Maminka zamyká auto.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-panskolnikzamykaskolu": {
+"text": "Pan školník zamyká školu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-chmyriletavzduchem": {
+"text": "Chmýří létá vzduchem.",
+"voice": "ucitelka",
+"match": 0.95
+},
+"d-m-vlesejevelkamytina": {
+"text": "V lese je velká mýtina.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-myslivecstojivlese": {
+"text": "Myslivec stojí v lese.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-mysliveckrmisrnu": {
+"text": "Myslivec krmí srnu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-milydedecekumylauto": {
+"text": "Milý dědeček umyl auto.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-misuumyjimydlem": {
+"text": "Mísu umyji mýdlem.",
+"voice": "ucitelka",
+"match": 0.941
+},
+"d-m-zaminutusiumyjiruce": {
+"text": "Za minutu si umyji ruce.",
+"voice": "ucitelka",
+"match": 0.978
+},
+"d-m-chcimitkoloaumytho": {
+"text": "Chci mít kolo a umýt ho.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-kockapijezmiskyavidimys": {
+"text": "Kočka pije z misky a vidí myš.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-mysmizivnore": {
+"text": "Myš mizí v noře.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-spinavoumikinumusimumyt": {
+"text": "Špinavou mikinu musím umýt.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-miclezinamytine": {
+"text": "Míč leží na mýtině.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-babickaumyvanadobi": {
+"text": "Babička umývá nádobí.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-hlemyzdmizipodlistem": {
+"text": "Hlemýžď mizí pod listem.",
+"voice": "ucitelka",
+"match": 0.933
+},
+"d-p-pysnypavroztahl": {
+"text": "Pyšný páv roztáhl ocas.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-tatanesepytel": {
+"text": "Táta nese pytel brambor.",
+"voice": "ucitelka",
+"match": 0.978
+},
+"d-p-pesmacerny": {
+"text": "Pes má černý pysk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-netopyrspive": {
+"text": "Netopýr spí ve dne.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-slepysnenihad": {
+"text": "Slepýš není had.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-vcelanesepyl": {
+"text": "Včela nese pyl do úlu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-kunmatvrde": {
+"text": "Kůň má tvrdé kopyto.",
+"voice": "ucitelka",
+"match": 0.947
+},
+"d-p-honzaklopytlo": {
+"text": "Honza klopýtl o kámen.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-snihsetrpyti": {
+"text": "Sníh se třpytí na slunci.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-evapijecaj": {
+"text": "Eva pije čaj z hrnku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-dedecekrezedrevo": {
+"text": "Dědeček řeže dřevo pilou.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-ptacekmamekke": {
+"text": "Ptáček má měkké pírko.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-pirathledapoklad": {
+"text": "Pirát hledá poklad.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-petrzpivahezkou": {
+"text": "Petr zpívá hezkou píseň.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-opicelezena": {
+"text": "Opice leze na strom.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-kapitanridivelkou": {
+"text": "Kapitán řídí velkou loď.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-malypytliklezi": {
+"text": "Malý pytlík leží na stole.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-tenklukje": {
+"text": "Ten kluk je pyšný na svůj obrázek.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-netopyrvisihlavou": {
+"text": "Netopýr visí hlavou dolů.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-slepyslezepod": {
+"text": "Slepýš leze pod kámen.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-zlutypylje": {
+"text": "Žlutý pyl je na květu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-klopytampreskoren": {
+"text": "Klopýtám přes kořen.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-pysnykohoutstoji": {
+"text": "Pyšný kohout stojí na plotě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-pespijevodu": {
+"text": "Pes pije vodu z misky.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-tatamav": {
+"text": "Táta má v dílně pilu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-piratmadrevenou": {
+"text": "Pirát má dřevěnou nohu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-maminkanesepytlik": {
+"text": "Maminka nese pytlík mouky.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-zviretukakopytem": {
+"text": "Zvíře ťuká kopytem o zem.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-evasepri": {
+"text": "Eva se při pochvale zapýřila.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-vcelaopylujekvet": {
+"text": "Včela opyluje květ.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-malypetruz": {
+"text": "Malý Petr už spí.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-piratukrylpytel": {
+"text": "Pirát ukryl pytel zlata.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-pessiolizuje": {
+"text": "Pes si olizuje pysk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-pysnaliskakraci": {
+"text": "Pyšná liška kráčí lesem.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-p-netopyrletav": {
+"text": "Netopýr létá v noci.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-synjdedo": {
+"text": "Syn jde do školy.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-nassyncte": {
+"text": "Náš syn čte knížku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-jsemuzsyty": {
+"text": "Jsem už sytý.",
+"voice": "ucitelka",
+"match": 0.833
+},
+"d-s-tatakrajisyr": {
+"text": "Táta krájí sýr.",
+"voice": "ucitelka",
+"match": 0.857
+},
+"d-s-mysradaji": {
+"text": "Myš ráda jí sýr.",
+"voice": "ucitelka",
+"match": 0.828
+},
+"d-s-masojejeste": {
+"text": "Maso je ještě syrové.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-dnesjesychrave": {
+"text": "Dnes je sychravé počasí.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-travavlete": {
+"text": "Tráva v létě usychá.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-sykorasedina": {
+"text": "Sýkora sedí na větvi.",
+"voice": "ucitelka",
+"match": 0.95
+},
+"d-s-sycekhoukav": {
+"text": "Sýček houká v noci.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-syselvykouklz": {
+"text": "Sysel vykoukl z nory.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-hadsyciv": {
+"text": "Had syčí v trávě.",
+"voice": "ucitelka",
+"match": 0.938
+},
+"d-s-maminkasypecukr": {
+"text": "Maminka sype cukr na koláč.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-medvedsenasytil": {
+"text": "Medvěd se nasytil medem.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-damsisyrovy": {
+"text": "Mám rád sýrovou omáčku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-maminkaposypaladort": {
+"text": "Maminka posypala dort cukrem.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-silnymedvedzvedl": {
+"text": "Silný medvěd zvedl kámen.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-sirupjesladky": {
+"text": "Sirup je sladký.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-maminkacedicaj": {
+"text": "Maminka cedí čaj sítkem.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-hrdinamavelkou": {
+"text": "Hrdina má velkou sílu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-kralmelsidlo": {
+"text": "Král měl sídlo na hradě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-kockasycina": {
+"text": "Kočka syčí na psa.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-syrjezluty": {
+"text": "Sýr je žlutý.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-klukrozsypalpisek": {
+"text": "Kluk rozsypal písek.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-sykorazobeseminka": {
+"text": "Sýkora zobe semínka.",
+"voice": "ucitelka",
+"match": 0.947
+},
+"d-s-syrovevejcese": {
+"text": "Syrové vejce se rozbilo.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-evasypezrni": {
+"text": "Eva sype zrní slepici.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-zimajesychrava": {
+"text": "Zima je sychravá a mokrá.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-kvetinausychabez": {
+"text": "Květina usychá bez vody.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-dedeceksypeptakum": {
+"text": "Dědeček sype ptákům zrní.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-zlutysyrlezi": {
+"text": "Žlutý sýr leží na talíři.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-mojesestraje": {
+"text": "Moje sestra je silná.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-pessenasytil": {
+"text": "Pes se nasytil.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-synnesesyr": {
+"text": "Syn nese sýr domů.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-s-moukusypupres": {
+"text": "Mouku sypu přes síto.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vylet-vlak": {
+"text": "Na výlet pojedeme vlakem.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-honzavyhralzavod": {
+"text": "Honza vyhrál závod.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-evavybralacervene": {
+"text": "Eva vybrala červené jablko.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-babickahezkyvypravi": {
+"text": "Babička hezky vypráví pohádku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-zoknaje": {
+"text": "Z okna je krásný výhled.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-dnesmamevyborny": {
+"text": "Dnes máme výborný oběd.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-pesvyskocilna": {
+"text": "Pes vyskočil na gauč.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-maminkavysavakoberec": {
+"text": "Maminka vysává koberec.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-tatavyjelautem": {
+"text": "Táta vyjel autem z garáže.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vyplnprosimtest": {
+"text": "Vyplň prosím test.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-klukvybehlze": {
+"text": "Kluk vyběhl ze dveří.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-petrvyneslkos": {
+"text": "Petr vynesl koš.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vytahjedenahoru": {
+"text": "Výtah jede nahoru.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-navyletejsem": {
+"text": "Na výletě jsem viděl hrad.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-evavylezlana": {
+"text": "Eva vylezla na strom.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-tatavymenilkolo": {
+"text": "Táta vyměnil kolo.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vyndejprosimtalir": {
+"text": "Vyndej prosím talíř.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-ucitelvysvetlujeukol": {
+"text": "Učitel vysvětluje úkol.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-maminkavypilacaj": {
+"text": "Maminka vypila čaj.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-pavelvyhodilpapir": {
+"text": "Pavel vyhodil papír do koše.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vyjdetedo": {
+"text": "Vy jdete do kina.",
+"voice": "ucitelka",
+"match": 0.968
+},
+"d-v-vlkvyjena": {
+"text": "Vlk vyje na měsíc.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vyrsedina": {
+"text": "Výr sedí na stromě.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vevodeje": {
+"text": "Ve vodě je silný vír.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vydraplavev": {
+"text": "Vydra plave v řece.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vydrachytilarybu": {
+"text": "Vydra chytila rybu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-honzavyskaradosti": {
+"text": "Honza výská radostí.",
+"voice": "ucitelka",
+"match": 0.947
+},
+"d-v-evazavyskalaradosti": {
+"text": "Eva zavýskala radostí.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-mamedomastary": {
+"text": "Máme doma starý zvyk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-pessizvykl": {
+"text": "Pes si zvykl na nový domov.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-tatazvykazvykacku": {
+"text": "Táta žvýká žvýkačku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-nezvykejprihodine": {
+"text": "Nežvýkej při hodině.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-stromjevysoky": {
+"text": "Strom je vysoký.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-tatajevyssi": {
+"text": "Táta je vyšší než já.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vitrfoukaod": {
+"text": "Vítr fouká od lesa.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vilamakouzelnou": {
+"text": "Víla má kouzelnou hůlku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vidlickalezi": {
+"text": "Vidlička leží u talíře.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-vickojena": {
+"text": "Víčko je na láhvi.",
+"voice": "ucitelka",
+"match": 0.941
+},
+"d-v-svickahorina": {
+"text": "Svíčka hoří na dortu.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-v-venkujevelky": {
+"text": "Venku je velký povyk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-brzy-zazvoni-na-prestavku": {
+"text": "Brzy zazvoní na přestávku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-brzy-bude-obed": {
+"text": "Brzy bude oběd.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-brzy-skonci-skola": {
+"text": "Brzy skončí škola.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-tata-vstava-brzy-rano": {
+"text": "Táta vstává brzy ráno.",
+"voice": "ucitelka",
+"match": 0.952
+},
+"d-z-maminka-brzy-prijde-domu": {
+"text": "Maminka brzy přijde domů.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-ceka-nas-brzky-odjezd": {
+"text": "Čeká nás brzký odjezd.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-jazyk-zaby-je-dlouhy": {
+"text": "Jazyk žáby je dlouhý.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-had-ma-rozeklany-jazyk": {
+"text": "Had má rozeklaný jazyk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-jazycek-na-vaze-se-hybe": {
+"text": "Jazýček na váze se hýbe.",
+"voice": "ucitelka",
+"match": 0.957
+},
+"d-z-tahle-kvetina-se-nazyva-sedmikraska": {
+"text": "Tahle květina se nazývá sedmikráska.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-ta-hra-se-nazyva-schovavana": {
+"text": "Ta hra se nazývá schovávaná.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-jazykolam-je-tezky": {
+"text": "Jazykolam je těžký.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-nemcina-je-cizi-jazyk": {
+"text": "Němčina je cizí jazyk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-jazykova-hra-je-zabavna": {
+"text": "Jazyková hra je zábavná.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-zitra-pujdu-brzy-na-krouzek": {
+"text": "Zítra půjdu brzy na kroužek.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-zitra-prijede-teta-brzy-rano": {
+"text": "Zítra přijede teta brzy ráno.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-v-zime-se-brzy-stmiva": {
+"text": "V zimě se brzy stmívá.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-zimni-bunda-brzy-zmizi-ze-skrine": {
+"text": "Zimní bunda brzy zmizí ze skříně.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-brzy-napadne-prvni-snih": {
+"text": "Brzy napadne první sníh.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-pes-olizuje-jazykem-misku": {
+"text": "Pes olizuje jazykem misku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-cizi-pes-vyplazuje-jazyk": {
+"text": "Cizí pes vyplazuje jazyk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-vozik-pojede-brzy-domu": {
+"text": "Vozík pojede brzy domů.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-brzy-ziskame-prvni-misto": {
+"text": "Brzy získáme první místo.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-kocour-ziva-a-ukazuje-jazyk": {
+"text": "Kocour zívá a ukazuje jazyk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-jazylka-je-mala-kost-pod-jazykem": {
+"text": "Jazylka je malá kost pod jazykem.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-trener-vyzyva-kluka-k-treninku": {
+"text": "Trenér vyzývá kluka k tréninku.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-tuto-zeleninu-nazyvame-mrkev": {
+"text": "Tuto zeleninu nazýváme mrkev.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-zitra-pojedeme-brzy-na-hory": {
+"text": "Zítra pojedeme brzy na hory.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-zimni-cepici-nosim-brzy-rano": {
+"text": "Zimní čepici nosím brzy ráno.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-zitra-se-budu-ucit-cizi-jazyk": {
+"text": "Zítra se budu učit cizí jazyk.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-jazykovy-krouzek-mam-v-utery": {
+"text": "Jazykový kroužek mám v úterý.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-papousek-se-brzy-nauci-mluvit": {
+"text": "Papoušek se brzy naučí mluvit.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-lyzar-jede-brzy-na-zimni-zavod": {
+"text": "Lyžař jede brzy na zimní závod.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-zkus-rict-tento-jazykolam": {
+"text": "Zkus říct tento jazykolam.",
+"voice": "ucitelka",
+"match": 0.98
+},
+"d-z-kocka-ma-drsny-jazycek": {
+"text": "Kočka má drsný jazýček.",
+"voice": "ucitelka",
+"match": 0.955
+},
+"d-z-ta-rostlina-se-nazyva-kaktus": {
+"text": "Ta rostlina se nazývá kaktus.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-z-pes-brzy-dostane-kost": {
+"text": "Pes brzy dostane kost.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bydlit": {
+"text": "bydlit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bydliste": {
+"text": "bydliště",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byyt": {
+"text": "být",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byyvat": {
+"text": "bývat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-zbytek": {
+"text": "zbytek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-uubytek": {
+"text": "úbytek",
+"voice": "ucitelka",
+"match": 0.833
+},
+"w/b-prebytek": {
+"text": "přebytek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-neodbytnyy": {
+"text": "neodbytný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obyyvat": {
+"text": "obývat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obyyvaak": {
+"text": "obývák",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obyyvacii": {
+"text": "obývací",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byt": {
+"text": "byt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bytovyy": {
+"text": "bytový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-priibytek": {
+"text": "příbytek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-naabytek": {
+"text": "nábytek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-naabytkovyy": {
+"text": "nábytkový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-dobytek": {
+"text": "dobytek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-dobytcii": {
+"text": "dobytčí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bystryy": {
+"text": "bystrý",
+"voice": "ucitelka",
+"match": 0.833
+},
+"w/b-bylinka": {
+"text": "bylinka",
+"voice": "ucitelka",
+"match": 0.467
+},
+"w/b-bylinkovyy": {
+"text": "bylinkový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-kobylii": {
+"text": "kobylí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-byycek": {
+"text": "býček",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-biida": {
+"text": "bída",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bitva": {
+"text": "bitva",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-pobiihat": {
+"text": "pobíhat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obiihat": {
+"text": "obíhat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-vybiihat": {
+"text": "vybíhat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-hbityy": {
+"text": "hbitý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-nabiidnout": {
+"text": "nabídnout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-pobiidka": {
+"text": "pobídka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-nabiijecka": {
+"text": "nabíječka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-nabiijet": {
+"text": "nabíjet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-dobiit": {
+"text": "dobít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-nabiirat": {
+"text": "nabírat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-sbiirat": {
+"text": "sbírat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-sbiirka": {
+"text": "sbírka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-vybiirat": {
+"text": "vybírat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-prebiirat": {
+"text": "přebírat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-rybicka": {
+"text": "rybička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-zabii": {
+"text": "žabí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-holubicka": {
+"text": "holubička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-holubii": {
+"text": "holubí",
+"voice": "ucitelka",
+"match": 0.857
+},
+"w/b-hrebiik": {
+"text": "hřebík",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-pribil": {
+"text": "přibil",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bizon": {
+"text": "bizon",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obilii": {
+"text": "obilí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-kabinet": {
+"text": "kabinet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-vybiijenaa": {
+"text": "vybíjená",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-odbiijenaa": {
+"text": "odbíjená",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-hubicka": {
+"text": "hubička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-chlubit": {
+"text": "chlubit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-zlobit": {
+"text": "zlobit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-hrib": {
+"text": "hřib",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/b-cibule": {
+"text": "cibule",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-dobytci-c": {
+"text": "dobytčí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-bicik-c": {
+"text": "bičík",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obrii": {
+"text": "obří",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-priibeh": {
+"text": "příběh",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-rybniik": {
+"text": "rybník",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-rybiz-r": {
+"text": "rybíz",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-priiklad": {
+"text": "příklad",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-ciizek": {
+"text": "čížek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-priibytku": {
+"text": "příbytku",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-pribyslavskyy": {
+"text": "přibyslavský",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-obyvatelee": {
+"text": "obyvatelé",
+"voice": "ucitelka",
+"match": 0.889
+},
+"w/b-byyci": {
+"text": "býci",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-nabiizet": {
+"text": "nabízet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-naabytku": {
+"text": "nábytku",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/b-dobytka": {
+"text": "dobytka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-slyset": {
+"text": "slyšet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-uslyset": {
+"text": "uslyšet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-vyslyset": {
+"text": "vyslyšet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-mlyynek": {
+"text": "mlýnek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-mlynaar": {
+"text": "mlynář",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-blyyskat": {
+"text": "blýskat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-polykat": {
+"text": "polykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-polykaanii": {
+"text": "polykání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-spolykat": {
+"text": "spolykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plynout": {
+"text": "plynout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plyn": {
+"text": "plyn",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plynnyy": {
+"text": "plynný",
+"voice": "ucitelka",
+"match": 0.727
+},
+"w/l-plynovyy": {
+"text": "plynový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plynule": {
+"text": "plynule",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plynulyy": {
+"text": "plynulý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plynovod": {
+"text": "plynovod",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-vyplynout": {
+"text": "vyplynout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-vyplyyvat": {
+"text": "vyplývat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-splynout": {
+"text": "splynout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plyytvat": {
+"text": "plýtvat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-vyplyytvat": {
+"text": "vyplýtvat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-vzlykat": {
+"text": "vzlykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-vzlykaanii": {
+"text": "vzlykání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lyykovyy": {
+"text": "lýkový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lyzovaanii": {
+"text": "lyžování",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lyzar": {
+"text": "lyžař",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/l-lyzarskyy": {
+"text": "lyžařský",
+"voice": "ucitelka",
+"match": 0.875
+},
+"w/l-pelynek": {
+"text": "pelyněk",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plysovyy": {
+"text": "plyšový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-list": {
+"text": "list",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-liistek": {
+"text": "lístek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-liipa": {
+"text": "lípa",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-liinyy": {
+"text": "líný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lilie": {
+"text": "lilie",
+"voice": "ucitelka",
+"match": 0.889
+},
+"w/l-litr": {
+"text": "litr",
+"voice": "ucitelka",
+"match": 0.889
+},
+"w/l-litovat": {
+"text": "litovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-liizat": {
+"text": "lízat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-liiska": {
+"text": "líska",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-limonaada": {
+"text": "limonáda",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-limetka": {
+"text": "limetka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-linka": {
+"text": "linka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lidee": {
+"text": "lidé",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lisejniik": {
+"text": "lišejník",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-listopad": {
+"text": "listopad",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-lijaak": {
+"text": "liják",
+"voice": "ucitelka",
+"match": 0.727
+},
+"w/l-liitost": {
+"text": "lítost",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-liga": {
+"text": "liga",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-liivanec": {
+"text": "lívanec",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-licinka": {
+"text": "ličinka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-sliva": {
+"text": "sliva",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-slina": {
+"text": "slina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-slizkyy": {
+"text": "slizký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-blikat": {
+"text": "blikat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-pliice": {
+"text": "plíce",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-plivat": {
+"text": "plivat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-pliisen": {
+"text": "plíseň",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-pliinka": {
+"text": "plínka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-pliizit": {
+"text": "plížit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-pliiskanice": {
+"text": "plískanice",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-klika": {
+"text": "klika",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-kliiste": {
+"text": "klíště",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-malina": {
+"text": "malina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-maliir": {
+"text": "malíř",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-maliicek": {
+"text": "malíček",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-policka": {
+"text": "polička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-poliicko": {
+"text": "políčko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-pelikaan": {
+"text": "pelikán",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/l-pelichat": {
+"text": "pelichat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-myyt": {
+"text": "mýt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-umyyt": {
+"text": "umýt",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-myydlo": {
+"text": "mýdlo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-umyvadlo": {
+"text": "umyvadlo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mycka": {
+"text": "myčka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-smysl": {
+"text": "smysl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-vyymysl": {
+"text": "výmysl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-hmyz": {
+"text": "hmyz",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mysii": {
+"text": "myší",
+"voice": "ucitelka",
+"match": 0.75
+},
+"w/m-hlemyyzdii": {
+"text": "hlemýždí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-myytit": {
+"text": "mýtit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-myytina": {
+"text": "mýtina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-odemykat": {
+"text": "odemykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-uzamykat": {
+"text": "uzamykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-dmyychat": {
+"text": "dmýchat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-nachomyytnout": {
+"text": "nachomýtnout",
+"voice": "ucitelka",
+"match": 0.923
+},
+"w/m-myyto": {
+"text": "mýto",
+"voice": "ucitelka",
+"match": 0.75
+},
+"w/m-myytnee": {
+"text": "mýtné",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/m-miisa": {
+"text": "mísa",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miichat": {
+"text": "míchat",
+"voice": "ucitelka",
+"match": 0.923
+},
+"w/m-milovat": {
+"text": "milovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miistnost": {
+"text": "místnost",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mikina": {
+"text": "mikina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-mikroskop": {
+"text": "mikroskop",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miijet": {
+"text": "míjet",
+"voice": "ucitelka",
+"match": 0.25
+},
+"w/m-milimetr": {
+"text": "milimetr",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-miinus": {
+"text": "mínus",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/m-zamiirit": {
+"text": "zamířit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-namiirit": {
+"text": "namířit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/m-prominout": {
+"text": "prominout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-netopyyr": {
+"text": "netopýr",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-klopyytat": {
+"text": "klopýtat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pykat": {
+"text": "pykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pyyrit": {
+"text": "pýřit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-zapyyrit": {
+"text": "zapýřit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-zapyyrenyy": {
+"text": "zapýřený",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-cepyyrit": {
+"text": "čepýřit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-zpysnet": {
+"text": "zpyšnět",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pysne": {
+"text": "pyšně",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pysnit": {
+"text": "pyšnit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pytliik": {
+"text": "pytlík",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pytliicek": {
+"text": "pytlíček",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-opylovat": {
+"text": "opylovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-klopyytnout": {
+"text": "klopýtnout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-klopyytnutii": {
+"text": "klopýtnutí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-klopyytaanii": {
+"text": "klopýtání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-zpytovaanii": {
+"text": "zpytování",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-odpykat": {
+"text": "odpykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-nacepyyrit": {
+"text": "načepýřit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pilnyy": {
+"text": "pilný",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/p-pilot": {
+"text": "pilot",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piraat": {
+"text": "pirát",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piisnicka": {
+"text": "písnička",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piisek": {
+"text": "písek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piismeno": {
+"text": "písmeno",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piirko": {
+"text": "pírko",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piistala": {
+"text": "píšťala",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piipat": {
+"text": "pípat",
+"voice": "ucitelka",
+"match": 0.667
+},
+"w/p-piichat": {
+"text": "píchat",
+"voice": "ucitelka",
+"match": 0.923
+},
+"w/p-piichnout": {
+"text": "píchnout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pivonka": {
+"text": "pivoňka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pitnyy": {
+"text": "pitný",
+"voice": "ucitelka",
+"match": 0.417
+},
+"w/p-pichlavyy": {
+"text": "pichlavý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piiskoviste": {
+"text": "pískoviště",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pitii": {
+"text": "pití",
+"voice": "ucitelka",
+"match": 0.75
+},
+"w/p-pivovar": {
+"text": "pivovar",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piisar": {
+"text": "písař",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/p-piliny": {
+"text": "piliny",
+"voice": "ucitelka",
+"match": 0.909
+},
+"w/p-piisecek": {
+"text": "píseček",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pilnost": {
+"text": "pilnost",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-pilka": {
+"text": "pilka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piraatskyy": {
+"text": "pirátský",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piichnutii": {
+"text": "píchnutí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piisemka": {
+"text": "písemka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/p-piisemnyy": {
+"text": "písemný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-syn": {
+"text": "syn",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-syyr": {
+"text": "sýr",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-usychat": {
+"text": "usychat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-syykora": {
+"text": "sýkora",
+"voice": "ucitelka",
+"match": 0.833
+},
+"w/s-synek": {
+"text": "synek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-synovec": {
+"text": "synovec",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-synaacek": {
+"text": "synáček",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-nasytit": {
+"text": "nasytit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sytit": {
+"text": "sytit",
+"voice": "ucitelka",
+"match": 0.417
+},
+"w/s-nasycenyy": {
+"text": "nasycený",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-syrove": {
+"text": "syrově",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-vysychaanii": {
+"text": "vysychání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-syykorka": {
+"text": "sýkorka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sycenii": {
+"text": "syčení",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sypkyy": {
+"text": "sypký",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/s-nasypat": {
+"text": "nasypat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-vysypat": {
+"text": "vysypat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-zasypat": {
+"text": "zasypat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-posypat": {
+"text": "posypat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-siila": {
+"text": "síla",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-sirotek": {
+"text": "sirotek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-siito": {
+"text": "síto",
+"voice": "ucitelka",
+"match": 0.3
+},
+"w/s-siitko": {
+"text": "sítko",
+"voice": "ucitelka",
+"match": 0.2
+},
+"w/s-siite": {
+"text": "sítě",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-siidlo": {
+"text": "sídlo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-siidliste": {
+"text": "sídliště",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-silaak": {
+"text": "silák",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-siilit": {
+"text": "sílit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-posiilit": {
+"text": "posílit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-usilovat": {
+"text": "usilovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-posilovna": {
+"text": "posilovna",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-silne": {
+"text": "silně",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-usilovnyy": {
+"text": "usilovný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-posilovat": {
+"text": "posilovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-osiret": {
+"text": "osiřet",
+"voice": "ucitelka",
+"match": 0.923
+},
+"w/s-signaal": {
+"text": "signál",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-posiilat": {
+"text": "posílat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-vysiilat": {
+"text": "vysílat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-vysiilac": {
+"text": "vysílač",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/s-posilnit": {
+"text": "posilnit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-chyba": {
+"text": "chyba",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tyyden": {
+"text": "týden",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-nynii": {
+"text": "nyní",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-hyybat": {
+"text": "hýbat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-kytara": {
+"text": "kytara",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-chytryy": {
+"text": "chytrý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-chytit": {
+"text": "chytit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-rychlyy": {
+"text": "rychlý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-dlouhyy": {
+"text": "dlouhý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-sladkyy": {
+"text": "sladký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tichyy": {
+"text": "tichý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-staryy": {
+"text": "starý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-modryy": {
+"text": "modrý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-hladkyy": {
+"text": "hladký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tezkyy": {
+"text": "těžký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-hory": {
+"text": "hory",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-nohy": {
+"text": "nohy",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tykev": {
+"text": "tykev",
+"voice": "ucitelka",
+"match": 0.909
+},
+"w/tabor-jitro": {
+"text": "jitro",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-zivot": {
+"text": "život",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciislo": {
+"text": "číslo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciist": {
+"text": "číst",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciil": {
+"text": "cíl",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-citron": {
+"text": "citron",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jinyy": {
+"text": "jiný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jiit": {
+"text": "jít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-riizek": {
+"text": "řízek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-cirkus": {
+"text": "cirkus",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciitit": {
+"text": "cítit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-cizii": {
+"text": "cizí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jiskra": {
+"text": "jiskra",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jiist": {
+"text": "jíst",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-prineest": {
+"text": "přinést",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-prijiit": {
+"text": "přijít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-priiroda": {
+"text": "příroda",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-chybet": {
+"text": "chybět",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-chytat": {
+"text": "chytat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-hrnky": {
+"text": "hrnky",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-hracky": {
+"text": "hračky",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-kniizky": {
+"text": "knížky",
+"voice": "ucitelka",
+"match": 0.429
+},
+"w/tabor-kyyvat": {
+"text": "kývat",
+"voice": "ucitelka",
+"match": 0.455
+},
+"w/tabor-hyena": {
+"text": "hyena",
+"voice": "ucitelka",
+"match": 0.727
+},
+"w/tabor-ryysovat": {
+"text": "rýsovat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-dyychat": {
+"text": "dýchat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-chaty": {
+"text": "chaty",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-sny": {
+"text": "sny",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-vlny": {
+"text": "vlny",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-lezii": {
+"text": "leží",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ziit": {
+"text": "žít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ziizala": {
+"text": "žížala",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-siit": {
+"text": "šít",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-siilenyy": {
+"text": "šílený",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-slysii": {
+"text": "slyší",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-tocii": {
+"text": "točí",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-cistota": {
+"text": "čistota",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciitanka": {
+"text": "čítanka",
+"voice": "ucitelka",
+"match": 0.438
+},
+"w/tabor-ciihat": {
+"text": "číhat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-riicka": {
+"text": "říčka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-horii": {
+"text": "hoří",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-cizinec": {
+"text": "cizinec",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciivka": {
+"text": "cívka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ciilit": {
+"text": "cílit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jiizda": {
+"text": "jízda",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jinak": {
+"text": "jinak",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-jiste": {
+"text": "jistě",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-priimo": {
+"text": "přímo",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-priistav": {
+"text": "přístav",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-striihat": {
+"text": "stříhat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-priisera": {
+"text": "příšera",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vysokyy": {
+"text": "vysoký",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyskat": {
+"text": "výskat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zvykat": {
+"text": "zvykat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zvyykat": {
+"text": "žvýkat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vydra": {
+"text": "vydra",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyzle": {
+"text": "vyžle",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-povyk": {
+"text": "povyk",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyysina": {
+"text": "výšina",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-povyysit": {
+"text": "povýšit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zvyysenii": {
+"text": "zvýšení",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-povyysenii": {
+"text": "povýšení",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyskot": {
+"text": "výskot",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zavyyskat": {
+"text": "zavýskat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zvyklyy": {
+"text": "zvyklý",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zvyknout": {
+"text": "zvyknout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zvyykacka": {
+"text": "žvýkačka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-zvyykaanii": {
+"text": "žvýkání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-prezvyykat": {
+"text": "přežvýkat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vydrii": {
+"text": "vydří",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyylet": {
+"text": "výlet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vybrat": {
+"text": "vybrat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyber": {
+"text": "výběr",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/v-vyjet": {
+"text": "vyjet",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyjezd": {
+"text": "výjezd",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vypsat": {
+"text": "vypsat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyskocit": {
+"text": "vyskočit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vyyroba": {
+"text": "výroba",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viitr": {
+"text": "vítr",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viir": {
+"text": "vír",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viino": {
+"text": "víno",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vinnyy": {
+"text": "vinný",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/v-vinar": {
+"text": "vinař",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viice": {
+"text": "více",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viira": {
+"text": "víra",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viitejte": {
+"text": "vítejte",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vinout": {
+"text": "vinout",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viirit": {
+"text": "vířit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vinohrad": {
+"text": "vinohrad",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viitanyy": {
+"text": "vítaný",
+"voice": "ucitelka",
+"match": 0.429
+},
+"w/v-viitaanii": {
+"text": "vítání",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viditelnyy": {
+"text": "viditelný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viikend": {
+"text": "víkend",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-viitezka": {
+"text": "vítězka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-vinohradniik": {
+"text": "vinohradník",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-obvinit": {
+"text": "obvinit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-sviitit": {
+"text": "svítit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-sviicka": {
+"text": "svíčka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-sviitilna": {
+"text": "svítilna",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-chviile": {
+"text": "chvíle",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-chvilka": {
+"text": "chvilka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/v-hviizdat": {
+"text": "hvízdat",
+"voice": "ucitelka",
+"match": 0.8
+},
+"w/v-rozsviitit": {
+"text": "rozsvítit",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-jazyk": {
+"text": "jazyk",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-jazykovyy": {
+"text": "jazykový",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-jazykolam": {
+"text": "jazykolam",
+"voice": "ucitelka",
+"match": 0.941
+},
+"w/z-jazylka": {
+"text": "jazylka",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-nazyyvanyy": {
+"text": "nazývaný",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-vyzyyvat": {
+"text": "vyzývat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-zimnii": {
+"text": "zimní",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-ziitrek": {
+"text": "zítřek",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-naziitrii": {
+"text": "nazítří",
+"voice": "ucitelka",
+"match": 0.933
+},
+"w/z-ziiskat": {
+"text": "získat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-ziiskaavat": {
+"text": "získávat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/z-ziirat": {
+"text": "zírat",
+"voice": "ucitelka",
+"match": 1.0
+},
+"d-m-myjdemedoskoly": {
+"text": "My jdeme do školy.",
+"voice": "ucitelka",
+"match": 1.0
+},
+"w/tabor-ryyt": {
+"text": "rýt",
+"voice": "ucitelka",
+"match": 0.375
+},
+"w/l-kliin": {
+"text": "klín",
+"voice": "ucitelka",
+"match": 0.75
+}
+}
