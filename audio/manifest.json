@@ -1457,7 +1457,7 @@
 "w/m-miile": {
 "text": "míle",
 "voice": "ucitelka",
-"match": 0.4
+"match": 0.5
 },
 "w/m-miisit": {
 "text": "mísit",
@@ -1622,7 +1622,7 @@
 "w/p-trpyt": {
 "text": "třpyt",
 "voice": "ucitelka",
-"match": 0.417
+"match": 0.8
 },
 "w/p-trpytivyy": {
 "text": "třpytivý",
@@ -1847,7 +1847,7 @@
 "w/s-uusilii": {
 "text": "úsilí",
 "voice": "ucitelka",
-"match": 0.417
+"match": 0.8
 },
 "w/s-zasiit": {
 "text": "zasít",
@@ -2152,7 +2152,7 @@
 "w/tabor-kyychat": {
 "text": "kýchat",
 "voice": "ucitelka",
-"match": 0.769
+"match": 0.923
 },
 "w/tabor-kuchyne": {
 "text": "kuchyně",
@@ -2212,7 +2212,7 @@
 "w/tabor-dny": {
 "text": "dny",
 "voice": "ucitelka",
-"match": 0.375
+"match": 1.0
 },
 "w/tabor-strany": {
 "text": "strany",
@@ -2432,7 +2432,7 @@
 "w/v-vichrice": {
 "text": "vichřice",
 "voice": "ucitelka",
-"match": 0.824
+"match": 1.0
 },
 "w/v-vila": {
 "text": "vila",
@@ -2447,7 +2447,7 @@
 "w/v-visacii": {
 "text": "visací",
 "voice": "ucitelka",
-"match": 0.769
+"match": 0.923
 },
 "w/v-viiteznyy": {
 "text": "vítězný",
@@ -4462,7 +4462,7 @@
 "w/m-mysii": {
 "text": "myší",
 "voice": "ucitelka",
-"match": 0.75
+"match": 1.0
 },
 "w/m-hlemyyzdii": {
 "text": "hlemýždí",
@@ -4707,7 +4707,7 @@
 "w/p-piipat": {
 "text": "pípat",
 "voice": "ucitelka",
-"match": 0.667
+"match": 0.8
 },
 "w/p-piichat": {
 "text": "píchat",
@@ -4727,7 +4727,7 @@
 "w/p-pitnyy": {
 "text": "pitný",
 "voice": "ucitelka",
-"match": 0.417
+"match": 1.0
 },
 "w/p-pichlavyy": {
 "text": "pichlavý",
@@ -4742,7 +4742,7 @@
 "w/p-pitii": {
 "text": "pití",
 "voice": "ucitelka",
-"match": 0.75
+"match": 1.0
 },
 "w/p-pivovar": {
 "text": "pivovar",
@@ -4752,7 +4752,7 @@
 "w/p-piisar": {
 "text": "písař",
 "voice": "ucitelka",
-"match": 0.8
+"match": 1.0
 },
 "w/p-piliny": {
 "text": "piliny",
@@ -4837,7 +4837,7 @@
 "w/s-sytit": {
 "text": "sytit",
 "voice": "ucitelka",
-"match": 0.417
+"match": 1.0
 },
 "w/s-nasycenyy": {
 "text": "nasycený",
@@ -4907,7 +4907,7 @@
 "w/s-siitko": {
 "text": "sítko",
 "voice": "ucitelka",
-"match": 0.2
+"match": 1.0
 },
 "w/s-siite": {
 "text": "sítě",
@@ -5192,12 +5192,12 @@
 "w/tabor-kniizky": {
 "text": "knížky",
 "voice": "ucitelka",
-"match": 0.429
+"match": 0.833
 },
 "w/tabor-kyyvat": {
 "text": "kývat",
 "voice": "ucitelka",
-"match": 0.455
+"match": 1.0
 },
 "w/tabor-hyena": {
 "text": "hyena",
@@ -5272,7 +5272,7 @@
 "w/tabor-ciitanka": {
 "text": "čítanka",
 "voice": "ucitelka",
-"match": 0.438
+"match": 1.0
 },
 "w/tabor-ciihat": {
 "text": "číhat",
@@ -5532,7 +5532,7 @@
 "w/v-viitanyy": {
 "text": "vítaný",
 "voice": "ucitelka",
-"match": 0.429
+"match": 0.833
 },
 "w/v-viitaanii": {
 "text": "vítání",
@@ -5592,7 +5592,7 @@
 "w/v-hviizdat": {
 "text": "hvízdat",
 "voice": "ucitelka",
-"match": 0.8
+"match": 1.0
 },
 "w/v-rozsviitit": {
 "text": "rozsvítit",
@@ -5673,5 +5673,10 @@
 "text": "klín",
 "voice": "ucitelka",
 "match": 0.75
+},
+"w/m-mistr": {
+"text": "mistr",
+"voice": "ucitelka",
+"match": 0.909
 }
 }
